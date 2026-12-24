@@ -29,3 +29,7 @@ Open http://localhost:8000 in your browser.
 - Preview pages on narrow and wide screens.
 - Check keyboard navigation and image alternative text.
 - Avoid committing credentials or private contact information.
+
+## Development checks
+
+Run `python -m unittest discover -s tests -v` from the repository root. See [maintenance tools](docs/maintenance-tools.md) and [accessibility audits](docs/accessibility-tools.md) for read-only diagnostics.
