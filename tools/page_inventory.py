@@ -20,6 +20,7 @@ def inventory(root):
     for path in sorted(Path(root).glob("*.html")):
         parser = Metadata()
         parser.feed(path.read_text(encoding="utf-8"))
+        parser.close()
         yield path.name, parser.title.strip()
 
 if __name__ == "__main__":
