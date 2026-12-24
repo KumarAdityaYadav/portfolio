@@ -3,3 +3,4 @@
 input[type=search]{display:block;width:min(100%,32rem);padding:.75rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;background:var(--panel);color:var(--fg)}
 @media(max-width:480px){nav,main,footer{padding:1rem}.hero{padding:4rem 0}section{padding:2rem 0}}
 @media print{body{background:white;color:black}nav,button,.skip-link{display:none}a{color:black}article{background:white;border:1px solid #aaa}section,.hero{padding:1rem 0}}
+#projects article{margin-block:1rem}article h2,article h3{margin-top:0}
